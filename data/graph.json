@@ -6,7 +6,7 @@
       "name": "Blair Page",
       "detail": "Professional portfolio; self-reported experience and education.",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -16,7 +16,7 @@
       "name": "Rackspace Technology",
       "detail": "RHCE Linux Administrator / Cloud Ops / Infrastructure, 2014\u20132016",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -26,7 +26,7 @@
       "name": "Linux",
       "detail": "Technology explicitly listed in portfolio role descriptions.",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -36,7 +36,7 @@
       "name": "OpenStack",
       "detail": "Technology explicitly listed in portfolio role descriptions.",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -46,7 +46,7 @@
       "name": "MySQL",
       "detail": "Technology explicitly listed in portfolio role descriptions.",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -56,7 +56,7 @@
       "name": "MariaDB",
       "detail": "Technology explicitly listed in portfolio role descriptions.",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -66,7 +66,7 @@
       "name": "Galera",
       "detail": "Technology explicitly listed in portfolio role descriptions.",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -76,7 +76,7 @@
       "name": "Percona XtraDB Cluster",
       "detail": "Technology explicitly listed in portfolio role descriptions.",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -86,7 +86,7 @@
       "name": "WordPress",
       "detail": "Technology explicitly listed in portfolio role descriptions.",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -96,7 +96,7 @@
       "name": "Go",
       "detail": "Technology explicitly listed in portfolio role descriptions.",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -106,7 +106,7 @@
       "name": "Mailgun",
       "detail": "Technology explicitly listed in portfolio role descriptions.",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -116,7 +116,7 @@
       "name": "UpCloud",
       "detail": "Technical Support Engineer (IaaS), 2019\u20132020",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -126,7 +126,7 @@
       "name": "Windows Server",
       "detail": "Technology explicitly listed in portfolio role descriptions.",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -136,7 +136,7 @@
       "name": "Docker",
       "detail": "Technology explicitly listed in portfolio role descriptions.",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -146,7 +146,7 @@
       "name": "Kubernetes",
       "detail": "Technology explicitly listed in portfolio role descriptions.",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -156,7 +156,7 @@
       "name": "Terraform",
       "detail": "Technology explicitly listed in portfolio role descriptions.",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -166,7 +166,7 @@
       "name": "Ansible",
       "detail": "Technology explicitly listed in portfolio role descriptions.",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -176,7 +176,7 @@
       "name": "Puppet",
       "detail": "Technology explicitly listed in portfolio role descriptions.",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -186,7 +186,7 @@
       "name": "Chef",
       "detail": "Technology explicitly listed in portfolio role descriptions.",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -196,7 +196,7 @@
       "name": "Git",
       "detail": "Technology explicitly listed in portfolio role descriptions.",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -206,7 +206,7 @@
       "name": "MongoDB",
       "detail": "Technology explicitly listed in portfolio role descriptions.",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -216,7 +216,7 @@
       "name": "DNS",
       "detail": "Technology explicitly listed in portfolio role descriptions.",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -226,7 +226,7 @@
       "name": "TLS",
       "detail": "Technology explicitly listed in portfolio role descriptions.",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -236,7 +236,7 @@
       "name": "Cloudflare",
       "detail": "Technology explicitly listed in portfolio role descriptions.",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -246,7 +246,7 @@
       "name": "Liquid Web / Nexcess",
       "detail": "L3 Linux Managed Applications & Hosting Support Engineer, 2021\u20132025",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -256,7 +256,7 @@
       "name": "Apache",
       "detail": "Technology explicitly listed in portfolio role descriptions.",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -266,7 +266,7 @@
       "name": "NGINX",
       "detail": "Technology explicitly listed in portfolio role descriptions.",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -276,7 +276,7 @@
       "name": "PHP",
       "detail": "Technology explicitly listed in portfolio role descriptions.",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -286,7 +286,7 @@
       "name": "PostgreSQL",
       "detail": "Technology explicitly listed in portfolio role descriptions.",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -296,7 +296,7 @@
       "name": "Redis",
       "detail": "Technology explicitly listed in portfolio role descriptions.",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -306,7 +306,7 @@
       "name": "Elasticsearch",
       "detail": "Technology explicitly listed in portfolio role descriptions.",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -316,7 +316,7 @@
       "name": "HAProxy",
       "detail": "Technology explicitly listed in portfolio role descriptions.",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -326,7 +326,7 @@
       "name": "Varnish",
       "detail": "Technology explicitly listed in portfolio role descriptions.",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -336,7 +336,7 @@
       "name": "WooCommerce",
       "detail": "Technology explicitly listed in portfolio role descriptions.",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -346,7 +346,7 @@
       "name": "Magento",
       "detail": "Technology explicitly listed in portfolio role descriptions.",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -356,7 +356,7 @@
       "name": "Django",
       "detail": "Technology explicitly listed in portfolio role descriptions.",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -366,7 +366,7 @@
       "name": "Salesforce",
       "detail": "Technology explicitly listed in portfolio role descriptions.",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -376,7 +376,7 @@
       "name": "WP-CLI",
       "detail": "Technology explicitly listed in portfolio role descriptions.",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -386,7 +386,7 @@
       "name": "Premium Technologies",
       "detail": "Front-End Development & UX Design Intern, Feb\u2013Mar 2026",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -396,7 +396,7 @@
       "name": "HTML5",
       "detail": "Technology explicitly listed in portfolio role descriptions.",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -406,7 +406,7 @@
       "name": "CSS3",
       "detail": "Technology explicitly listed in portfolio role descriptions.",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -416,7 +416,7 @@
       "name": "REST APIs",
       "detail": "Technology explicitly listed in portfolio role descriptions.",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -426,7 +426,7 @@
       "name": "SEO",
       "detail": "Technology explicitly listed in portfolio role descriptions.",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -436,7 +436,7 @@
       "name": "UX design",
       "detail": "Technology explicitly listed in portfolio role descriptions.",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -446,7 +446,7 @@
       "name": "Shock Therapy Rebuilding",
       "detail": "Seasonal product management and digital modernization; portfolio lists 1997\u2013present",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -456,7 +456,7 @@
       "name": "Analytics",
       "detail": "Technology explicitly listed in portfolio role descriptions.",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -466,7 +466,7 @@
       "name": "Agile",
       "detail": "Technology explicitly listed in portfolio role descriptions.",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -476,7 +476,7 @@
       "name": "Freelance consulting",
       "detail": "Database administration, AWS cloud engineering and e-commerce development",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -486,7 +486,7 @@
       "name": "AWS",
       "detail": "Technology explicitly listed in portfolio role descriptions.",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -496,7 +496,7 @@
       "name": "EC2",
       "detail": "Technology explicitly listed in portfolio role descriptions.",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -506,7 +506,7 @@
       "name": "RDS",
       "detail": "Technology explicitly listed in portfolio role descriptions.",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -516,7 +516,7 @@
       "name": "DynamoDB",
       "detail": "Technology explicitly listed in portfolio role descriptions.",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -526,7 +526,7 @@
       "name": "S3",
       "detail": "Technology explicitly listed in portfolio role descriptions.",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -536,7 +536,7 @@
       "name": "CloudFront",
       "detail": "Technology explicitly listed in portfolio role descriptions.",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -546,7 +546,7 @@
       "name": "Lambda",
       "detail": "Technology explicitly listed in portfolio role descriptions.",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -556,7 +556,7 @@
       "name": "ProxySQL",
       "detail": "Technology explicitly listed in portfolio role descriptions.",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -566,7 +566,7 @@
       "name": "MBA AI Product Management",
       "detail": "Udacity \u00d7 Accenture; in progress",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -576,7 +576,7 @@
       "name": "BS Business Administration",
       "detail": "One final major elective listed; in progress",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -586,7 +586,7 @@
       "name": "AS Business Administration",
       "detail": "Graduated November 2025",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -596,7 +596,7 @@
       "name": "INSIDE LVMH Certificate",
       "detail": "Awarded November 10, 2026; Creation & Branding, Retail & Client Experience",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -606,7 +606,7 @@
       "name": "MongoDB M102",
       "detail": "MongoDB for DBAs; December 2014",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -616,7 +616,7 @@
       "name": "MongoDB M202",
       "detail": "Advanced Deployment & Operations; April 2015",
       "status": "portfolio-reported",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -626,7 +626,7 @@
       "name": "MaisonProof",
       "detail": "Public portfolio demonstration; not a production client engagement.",
       "status": "portfolio-demonstration",
-      "source": "https://blairyfairy.github.io/MaisonProof/",
+      "source": "https://blairpage.github.io/MaisonProof/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -636,7 +636,7 @@
       "name": "Product strategy",
       "detail": "Competency represented by portfolio project.",
       "status": "portfolio-demonstration",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -646,7 +646,7 @@
       "name": "AI Opportunity Lab",
       "detail": "Public portfolio demonstration; not a production client engagement.",
       "status": "portfolio-demonstration",
-      "source": "https://blairyfairy.github.io/AI_Opportunity_Lab_Professional/",
+      "source": "https://blairpage.github.io/AI_Opportunity_Lab_Professional/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -656,7 +656,7 @@
       "name": "AI opportunity evaluation",
       "detail": "Competency represented by portfolio project.",
       "status": "portfolio-demonstration",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -666,7 +666,7 @@
       "name": "SignalLens",
       "detail": "Public portfolio demonstration; not a production client engagement.",
       "status": "portfolio-demonstration",
-      "source": "https://blairyfairy.github.io/Signal_Lens/",
+      "source": "https://blairpage.github.io/Signal_Lens/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -676,7 +676,7 @@
       "name": "Customer discovery",
       "detail": "Competency represented by portfolio project.",
       "status": "portfolio-demonstration",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -686,7 +686,7 @@
       "name": "StrataForge",
       "detail": "Public portfolio demonstration; not a production client engagement.",
       "status": "portfolio-demonstration",
-      "source": "https://blairyfairy.github.io/Strata_Forge/",
+      "source": "https://blairpage.github.io/Strata_Forge/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -696,7 +696,7 @@
       "name": "Competitive positioning",
       "detail": "Competency represented by portfolio project.",
       "status": "portfolio-demonstration",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -706,7 +706,7 @@
       "name": "LaunchVector",
       "detail": "Public portfolio demonstration; not a production client engagement.",
       "status": "portfolio-demonstration",
-      "source": "https://blairyfairy.github.io/Launch_Vector/",
+      "source": "https://blairpage.github.io/Launch_Vector/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -716,7 +716,7 @@
       "name": "Release readiness",
       "detail": "Competency represented by portfolio project.",
       "status": "portfolio-demonstration",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -726,7 +726,7 @@
       "name": "CapitalAxis",
       "detail": "Public portfolio demonstration; not a production client engagement.",
       "status": "portfolio-demonstration",
-      "source": "https://blairyfairy.github.io/Capital_Axis/",
+      "source": "https://blairpage.github.io/Capital_Axis/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -736,7 +736,7 @@
       "name": "Investment analysis",
       "detail": "Competency represented by portfolio project.",
       "status": "portfolio-demonstration",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -746,7 +746,7 @@
       "name": "MarketCraft",
       "detail": "Public portfolio demonstration; not a production client engagement.",
       "status": "portfolio-demonstration",
-      "source": "https://blairyfairy.github.io/MarketCraft/",
+      "source": "https://blairpage.github.io/MarketCraft/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -756,7 +756,7 @@
       "name": "Marketing strategy",
       "detail": "Competency represented by portfolio project.",
       "status": "portfolio-demonstration",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -766,7 +766,7 @@
       "name": "SocialPulse",
       "detail": "Public portfolio demonstration; not a production client engagement.",
       "status": "portfolio-demonstration",
-      "source": "https://blairyfairy.github.io/Social_Pulse/",
+      "source": "https://blairpage.github.io/Social_Pulse/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -776,7 +776,7 @@
       "name": "Social campaigns",
       "detail": "Competency represented by portfolio project.",
       "status": "portfolio-demonstration",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -786,7 +786,7 @@
       "name": "ChannelAtlas",
       "detail": "Public portfolio demonstration; not a production client engagement.",
       "status": "portfolio-demonstration",
-      "source": "https://blairyfairy.github.io/ChannelAtlas/",
+      "source": "https://blairpage.github.io/ChannelAtlas/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -796,7 +796,7 @@
       "name": "Advertising analytics",
       "detail": "Competency represented by portfolio project.",
       "status": "portfolio-demonstration",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -806,7 +806,7 @@
       "name": "Incident triage",
       "detail": "Trace affected service dependencies, investigate latency and database health.",
       "status": "inferred-application",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -816,7 +816,7 @@
       "name": "Cloud migration",
       "detail": "Map source systems, target services and rollback dependencies.",
       "status": "inferred-application",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -826,7 +826,7 @@
       "name": "Reliability engineering",
       "detail": "Investigate availability and recovery dependencies.",
       "status": "inferred-application",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -836,7 +836,7 @@
       "name": "Technical account planning",
       "detail": "Connect customer requirements to platform options.",
       "status": "inferred-application",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -846,7 +846,7 @@
       "name": "Knowledge graph engineering",
       "detail": "Proposed application: ingest evidence, model relationships and query operational dependencies.",
       "status": "inferred-application",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -856,7 +856,7 @@
       "name": "Python",
       "detail": "Technology proposed for this demonstration, not evidence of prior employment use.",
       "status": "proposed",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -866,7 +866,7 @@
       "name": "Neo4j",
       "detail": "Technology proposed for this demonstration, not evidence of prior employment use.",
       "status": "proposed",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -876,7 +876,7 @@
       "name": "Cypher",
       "detail": "Technology proposed for this demonstration, not evidence of prior employment use.",
       "status": "proposed",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     },
@@ -886,7 +886,7 @@
       "name": "CloudFormation",
       "detail": "Technology proposed for this demonstration, not evidence of prior employment use.",
       "status": "proposed",
-      "source": "https://blairyfairy.github.io/BlairPage/",
+      "source": "https://blairpage.github.io/BlairPage/",
       "classification": "PUBLIC-DEMO",
       "provenance_scope": "Portfolio self-report or proposed application; inspect status"
     }
@@ -898,7 +898,7 @@
       "type": "HAS_EXPERIENCE",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "rack",
@@ -906,7 +906,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "rack",
@@ -914,7 +914,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "rack",
@@ -922,7 +922,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "rack",
@@ -930,7 +930,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "rack",
@@ -938,7 +938,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "rack",
@@ -946,7 +946,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "rack",
@@ -954,7 +954,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "rack",
@@ -962,7 +962,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "rack",
@@ -970,7 +970,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "blair",
@@ -978,7 +978,7 @@
       "type": "HAS_EXPERIENCE",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "up",
@@ -986,7 +986,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "up",
@@ -994,7 +994,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "up",
@@ -1002,7 +1002,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "up",
@@ -1010,7 +1010,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "up",
@@ -1018,7 +1018,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "up",
@@ -1026,7 +1026,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "up",
@@ -1034,7 +1034,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "up",
@@ -1042,7 +1042,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "up",
@@ -1050,7 +1050,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "up",
@@ -1058,7 +1058,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "up",
@@ -1066,7 +1066,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "up",
@@ -1074,7 +1074,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "up",
@@ -1082,7 +1082,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "up",
@@ -1090,7 +1090,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "blair",
@@ -1098,7 +1098,7 @@
       "type": "HAS_EXPERIENCE",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "liquid",
@@ -1106,7 +1106,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "liquid",
@@ -1114,7 +1114,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "liquid",
@@ -1122,7 +1122,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "liquid",
@@ -1130,7 +1130,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "liquid",
@@ -1138,7 +1138,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "liquid",
@@ -1146,7 +1146,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "liquid",
@@ -1154,7 +1154,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "liquid",
@@ -1162,7 +1162,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "liquid",
@@ -1170,7 +1170,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "liquid",
@@ -1178,7 +1178,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "liquid",
@@ -1186,7 +1186,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "liquid",
@@ -1194,7 +1194,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "liquid",
@@ -1202,7 +1202,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "liquid",
@@ -1210,7 +1210,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "liquid",
@@ -1218,7 +1218,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "liquid",
@@ -1226,7 +1226,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "liquid",
@@ -1234,7 +1234,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "liquid",
@@ -1242,7 +1242,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "liquid",
@@ -1250,7 +1250,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "liquid",
@@ -1258,7 +1258,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "liquid",
@@ -1266,7 +1266,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "liquid",
@@ -1274,7 +1274,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "blair",
@@ -1282,7 +1282,7 @@
       "type": "HAS_EXPERIENCE",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "premium",
@@ -1290,7 +1290,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "premium",
@@ -1298,7 +1298,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "premium",
@@ -1306,7 +1306,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "premium",
@@ -1314,7 +1314,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "premium",
@@ -1322,7 +1322,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "blair",
@@ -1330,7 +1330,7 @@
       "type": "HAS_EXPERIENCE",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "shock",
@@ -1338,7 +1338,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "shock",
@@ -1346,7 +1346,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "shock",
@@ -1354,7 +1354,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "shock",
@@ -1362,7 +1362,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "shock",
@@ -1370,7 +1370,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "blair",
@@ -1378,7 +1378,7 @@
       "type": "HAS_EXPERIENCE",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "freelance",
@@ -1386,7 +1386,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "freelance",
@@ -1394,7 +1394,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "freelance",
@@ -1402,7 +1402,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "freelance",
@@ -1410,7 +1410,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "freelance",
@@ -1418,7 +1418,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "freelance",
@@ -1426,7 +1426,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "freelance",
@@ -1434,7 +1434,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "freelance",
@@ -1442,7 +1442,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "freelance",
@@ -1450,7 +1450,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "freelance",
@@ -1458,7 +1458,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "freelance",
@@ -1466,7 +1466,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "freelance",
@@ -1474,7 +1474,7 @@
       "type": "USES_TECHNOLOGY",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "blair",
@@ -1482,7 +1482,7 @@
       "type": "HAS_LEARNING_RECORD",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "blair",
@@ -1490,7 +1490,7 @@
       "type": "HAS_LEARNING_RECORD",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "blair",
@@ -1498,7 +1498,7 @@
       "type": "HAS_LEARNING_RECORD",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "blair",
@@ -1506,7 +1506,7 @@
       "type": "HAS_LEARNING_RECORD",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "blair",
@@ -1514,7 +1514,7 @@
       "type": "HAS_LEARNING_RECORD",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "blair",
@@ -1522,7 +1522,7 @@
       "type": "HAS_LEARNING_RECORD",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "blair",
@@ -1530,7 +1530,7 @@
       "type": "HAS_PROJECT",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "project-MaisonProof",
@@ -1538,7 +1538,7 @@
       "type": "DEMONSTRATES",
       "status": "portfolio-demonstration",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "blair",
@@ -1546,7 +1546,7 @@
       "type": "HAS_PROJECT",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "project-AI_Opportunity_Lab_Professional",
@@ -1554,7 +1554,7 @@
       "type": "DEMONSTRATES",
       "status": "portfolio-demonstration",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "blair",
@@ -1562,7 +1562,7 @@
       "type": "HAS_PROJECT",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "project-Signal_Lens",
@@ -1570,7 +1570,7 @@
       "type": "DEMONSTRATES",
       "status": "portfolio-demonstration",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "blair",
@@ -1578,7 +1578,7 @@
       "type": "HAS_PROJECT",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "project-Strata_Forge",
@@ -1586,7 +1586,7 @@
       "type": "DEMONSTRATES",
       "status": "portfolio-demonstration",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "blair",
@@ -1594,7 +1594,7 @@
       "type": "HAS_PROJECT",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "project-Launch_Vector",
@@ -1602,7 +1602,7 @@
       "type": "DEMONSTRATES",
       "status": "portfolio-demonstration",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "blair",
@@ -1610,7 +1610,7 @@
       "type": "HAS_PROJECT",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "project-Capital_Axis",
@@ -1618,7 +1618,7 @@
       "type": "DEMONSTRATES",
       "status": "portfolio-demonstration",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "blair",
@@ -1626,7 +1626,7 @@
       "type": "HAS_PROJECT",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "project-MarketCraft",
@@ -1634,7 +1634,7 @@
       "type": "DEMONSTRATES",
       "status": "portfolio-demonstration",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "blair",
@@ -1642,7 +1642,7 @@
       "type": "HAS_PROJECT",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "project-Social_Pulse",
@@ -1650,7 +1650,7 @@
       "type": "DEMONSTRATES",
       "status": "portfolio-demonstration",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "blair",
@@ -1658,7 +1658,7 @@
       "type": "HAS_PROJECT",
       "status": "portfolio-reported",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "project-ChannelAtlas",
@@ -1666,7 +1666,7 @@
       "type": "DEMONSTRATES",
       "status": "portfolio-demonstration",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "blair",
@@ -1674,7 +1674,7 @@
       "type": "POTENTIAL_APPLICATION",
       "status": "inferred-application",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "incident",
@@ -1682,7 +1682,7 @@
       "type": "COULD_USE",
       "status": "inferred-application",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "incident",
@@ -1690,7 +1690,7 @@
       "type": "COULD_USE",
       "status": "inferred-application",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "incident",
@@ -1698,7 +1698,7 @@
       "type": "COULD_USE",
       "status": "inferred-application",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "incident",
@@ -1706,7 +1706,7 @@
       "type": "COULD_USE",
       "status": "inferred-application",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "incident",
@@ -1714,7 +1714,7 @@
       "type": "COULD_USE",
       "status": "inferred-application",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "blair",
@@ -1722,7 +1722,7 @@
       "type": "POTENTIAL_APPLICATION",
       "status": "inferred-application",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "migration",
@@ -1730,7 +1730,7 @@
       "type": "COULD_USE",
       "status": "inferred-application",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "migration",
@@ -1738,7 +1738,7 @@
       "type": "COULD_USE",
       "status": "inferred-application",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "migration",
@@ -1746,7 +1746,7 @@
       "type": "COULD_USE",
       "status": "inferred-application",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "migration",
@@ -1754,7 +1754,7 @@
       "type": "COULD_USE",
       "status": "inferred-application",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "migration",
@@ -1762,7 +1762,7 @@
       "type": "COULD_USE",
       "status": "inferred-application",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "blair",
@@ -1770,7 +1770,7 @@
       "type": "POTENTIAL_APPLICATION",
       "status": "inferred-application",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "reliability",
@@ -1778,7 +1778,7 @@
       "type": "COULD_USE",
       "status": "inferred-application",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "reliability",
@@ -1786,7 +1786,7 @@
       "type": "COULD_USE",
       "status": "inferred-application",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "reliability",
@@ -1794,7 +1794,7 @@
       "type": "COULD_USE",
       "status": "inferred-application",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "reliability",
@@ -1802,7 +1802,7 @@
       "type": "COULD_USE",
       "status": "inferred-application",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "blair",
@@ -1810,7 +1810,7 @@
       "type": "POTENTIAL_APPLICATION",
       "status": "inferred-application",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "customer",
@@ -1818,7 +1818,7 @@
       "type": "COULD_USE",
       "status": "inferred-application",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "customer",
@@ -1826,7 +1826,7 @@
       "type": "COULD_USE",
       "status": "inferred-application",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "customer",
@@ -1834,7 +1834,7 @@
       "type": "COULD_USE",
       "status": "inferred-application",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "blair",
@@ -1842,7 +1842,7 @@
       "type": "POTENTIAL_APPLICATION",
       "status": "inferred-application",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "graph",
@@ -1850,7 +1850,7 @@
       "type": "COULD_USE",
       "status": "inferred-application",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "graph",
@@ -1858,7 +1858,7 @@
       "type": "COULD_USE",
       "status": "inferred-application",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "graph",
@@ -1866,7 +1866,7 @@
       "type": "COULD_USE",
       "status": "inferred-application",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     },
     {
       "source": "graph",
@@ -1874,7 +1874,7 @@
       "type": "COULD_USE",
       "status": "inferred-application",
       "classification": "PUBLIC-DEMO",
-      "source_url": "https://blairyfairy.github.io/BlairPage/"
+      "source_url": "https://blairpage.github.io/BlairPage/"
     }
   ]
 }
